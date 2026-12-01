@@ -1,0 +1,18 @@
+{
+  "name": "caption-timeline-qa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@x402/core": "2.30.0",
+    "@x402/evm": "2.30.0",
+    "@x402/extensions": "2.30.0",
+    "@x402/hono": "2.30.0",
+    "hono": "4.13.7",
+    "zod": "4.6.6"
+  },
+  "version": "1.0.0",
+  "description": "Find overlaps, short cues and excessive reading speeds in a timed caption track."
+}
